@@ -53,3 +53,5 @@ cd ../kargo
 nohup ansible-playbook -i inventory/hosts cluster.yml -vvv  --flush-cache
 
 
+NOTE: CERT ISSUES,
+https://github.com/kubernetes/kubernetes/pull/14889/files?w=1
