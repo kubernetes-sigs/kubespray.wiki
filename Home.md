@@ -1,1 +1,1 @@
-Welcome to the kargo wiki!
+Welcome to the kubespray wiki!
